@@ -1,6 +1,7 @@
 {
-  "finished_at": "2026-09-29T01:45:44Z",
+  "finished_at": "2026-11-16T01:51:30Z",
   "errors": [
+    "delhi: open-meteo weather failed: all 3 attempts failed for https://api.open-meteo.com/v1/forecast: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)\"))",
     "mumbai: forecast crashed: window shape cannot be larger than input array shape",
     "bengaluru: forecast crashed: window shape cannot be larger than input array shape"
   ],
