@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-11-16T01:50:04Z",
-  "date_ist": "2026-11-16",
+  "generated_at": "2026-12-02T17:26:50Z",
+  "date_ist": "2026-12-02",
   "cities": {
     "delhi": {
       "name": "Delhi",
       "now": {
-        "pm25": 74.0,
+        "pm25": 171.8,
         "source": "latest daily (cams)",
-        "last_update": "2026-11-15"
+        "last_update": "2026-12-01"
       },
       "today": {
-        "target_date": "2026-11-16",
-        "pm25": 98.5,
-        "lo": 75.7,
-        "hi": 122.3,
-        "aqi": 229,
-        "category": "Poor"
+        "target_date": "2026-12-02",
+        "pm25": 184.4,
+        "lo": 142.8,
+        "hi": 255.6,
+        "aqi": 350,
+        "category": "Very Poor"
       },
       "tomorrow": {
-        "target_date": "2026-11-17",
-        "pm25": 104.3,
-        "lo": 78.2,
-        "hi": 129.4,
-        "aqi": 248,
-        "category": "Poor"
+        "target_date": "2026-12-03",
+        "pm25": 179.7,
+        "lo": 141.0,
+        "hi": 267.9,
+        "aqi": 346,
+        "category": "Very Poor"
       },
       "yesterday": null,
       "comparison": {
         "id": "cigarettes_day",
-        "text": "Breathing Delhi air today = smoking 3.5 cigarettes. No lighter needed.",
+        "text": "Breathing Delhi air today = smoking 8 cigarettes. No lighter needed.",
         "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence (Richard A. Muller and Elizabeth A. Muller)",
         "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
         "caveat": "A rule of thumb comparing health effects, not identical smoke. The authors call it a rough estimate, and unlike smoking, polluted air is breathed by everyone including kids."
@@ -37,41 +37,9 @@
     "mumbai": {
       "name": "Mumbai",
       "now": {
-        "pm25": 87.8,
+        "pm25": 95.8,
         "source": "latest daily (cams)",
-        "last_update": "2026-11-15"
-      },
-      "yesterday": null,
-      "comparison": {
-        "id": "cpcb_official",
-        "text": "Official Indian AQI: 193 out of 500, category 'Moderate'. That is the government's own scale.",
-        "source_name": "CPCB, National Air Quality Index (PM2.5 breakpoints)",
-        "source_url": "https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvQWJvdXRfQVFJLnBkZg==",
-        "caveat": "Computed from PM2.5 alone. The full CPCB AQI takes the worst sub-index across pollutants, so the official city AQI can be higher on days another pollutant dominates."
-      }
-    },
-    "pune": {
-      "name": "Pune",
-      "now": {
-        "pm25": 58.4,
-        "source": "latest daily (cams)",
-        "last_update": "2026-11-15"
-      },
-      "today": {
-        "target_date": "2026-11-16",
-        "pm25": 54.4,
-        "lo": 43.8,
-        "hi": 62.3,
-        "aqi": 91,
-        "category": "Satisfactory"
-      },
-      "tomorrow": {
-        "target_date": "2026-11-17",
-        "pm25": 54.7,
-        "lo": 44.2,
-        "hi": 62.6,
-        "aqi": 91,
-        "category": "Satisfactory"
+        "last_update": "2026-12-01"
       },
       "yesterday": null,
       "comparison": {
@@ -82,52 +50,84 @@
         "caveat": "A modeled global estimate for 2019, the latest WHO headline figure, with uncertainty in the millions."
       }
     },
-    "bengaluru": {
-      "name": "Bengaluru",
+    "pune": {
+      "name": "Pune",
       "now": {
-        "pm25": 32.3,
+        "pm25": 54.7,
         "source": "latest daily (cams)",
-        "last_update": "2026-11-15"
+        "last_update": "2026-12-01"
+      },
+      "today": {
+        "target_date": "2026-12-02",
+        "pm25": 49.2,
+        "lo": 41.4,
+        "hi": 62.8,
+        "aqi": 82,
+        "category": "Satisfactory"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-03",
+        "pm25": 51.5,
+        "lo": 40.8,
+        "hi": 67.2,
+        "aqi": 86,
+        "category": "Satisfactory"
       },
       "yesterday": null,
       "comparison": {
-        "id": "archive_worst_season",
-        "text": "Worst day this season so far: 42 ug/m3 on 2026-11-10. Today is below that. Receipts in the repo.",
-        "source_name": "VAYU archive (this repository's observation files)",
-        "source_url": "https://github.com/shamathakur77/vayu",
-        "caveat": "Computed from this project's own logged observations, which start when the project started. Git history is the proof."
+        "id": "heart_not_lungs",
+        "text": "Plot twist: 68 percent of outdoor air pollution deaths are heart disease and stroke. It was never just about your lungs.",
+        "source_name": "WHO fact sheet, Ambient (outdoor) air quality and health",
+        "source_url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+        "caveat": "WHO's breakdown of premature deaths linked to outdoor air pollution: 68 percent ischaemic heart disease and stroke, 14 percent COPD, 14 percent acute lower respiratory infection, 4 percent lung cancer."
+      }
+    },
+    "bengaluru": {
+      "name": "Bengaluru",
+      "now": {
+        "pm25": 23.7,
+        "source": "latest daily (cams)",
+        "last_update": "2026-12-01"
+      },
+      "yesterday": null,
+      "comparison": {
+        "id": "cigarettes_week",
+        "text": "A week of air like this = 7.5 cigarettes. Your lungs are keeping the receipts.",
+        "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence",
+        "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
+        "caveat": "Extends the Berkeley Earth per-day rule of thumb across a week at the same level. Real weeks vary day to day."
       }
     },
     "nashik": {
       "name": "Nashik",
       "now": {
-        "pm25": 46.9,
+        "pm25": 51.6,
         "source": "latest daily (cams)",
-        "last_update": "2026-11-15"
+        "last_update": "2026-12-01"
       },
       "today": {
-        "target_date": "2026-11-16",
-        "pm25": 49.5,
-        "lo": 39.5,
-        "hi": 54.3,
-        "aqi": 83,
+        "target_date": "2026-12-02",
+        "pm25": 50.7,
+        "lo": 37.7,
+        "hi": 59.2,
+        "aqi": 85,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-11-17",
-        "pm25": 49.9,
-        "lo": 38.3,
-        "hi": 55.4,
-        "aqi": 83,
+        "target_date": "2026-12-03",
+        "pm25": 48.8,
+        "lo": 42.5,
+        "hi": 59.7,
+        "aqi": 82,
         "category": "Satisfactory"
       },
       "yesterday": null,
       "comparison": {
-        "id": "who_daily_multiple",
-        "text": "That is 3x the WHO daily safe limit. The limit is 15. We are not close.",
-        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 24-hour average 15 ug/m3)",
-        "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
-        "caveat": "WHO guidelines are health-based targets, not legal limits. India's own national standard (60 ug/m3 for 24h PM2.5) is four times looser."
+        "id": "n95_works",
+        "text": "A NIOSH N95 removes at least 95 percent of airborne particles when it seals to your face. On days like this, it is not paranoia, it is arithmetic.",
+        "source_name": "CDC NIOSH, Proper N95 Respirator Use (Science Bulletin)",
+        "source_url": "https://www.cdc.gov/niosh/bulletin/2020/n95-preparedness.html",
+        "caveat": "The 95 percent is the certified filter performance with a proper seal. Beards, gaps and surgical masks do not deliver it."
       }
     }
   }
