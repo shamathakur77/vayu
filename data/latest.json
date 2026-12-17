@@ -1,45 +1,61 @@
 {
-  "generated_at": "2026-12-02T17:26:50Z",
-  "date_ist": "2026-12-02",
+  "generated_at": "2026-12-17T02:21:29Z",
+  "date_ist": "2026-12-17",
   "cities": {
     "delhi": {
       "name": "Delhi",
       "now": {
-        "pm25": 171.8,
-        "source": "latest daily (cams)",
-        "last_update": "2026-12-01"
+        "pm25": 322.0,
+        "source": "cpcb",
+        "last_update": "17-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-02",
-        "pm25": 184.4,
-        "lo": 142.8,
-        "hi": 255.6,
-        "aqi": 350,
+        "target_date": "2026-12-17",
+        "pm25": 137.0,
+        "lo": 85.5,
+        "hi": 172.7,
+        "aqi": 314,
         "category": "Very Poor"
       },
       "tomorrow": {
-        "target_date": "2026-12-03",
-        "pm25": 179.7,
-        "lo": 141.0,
-        "hi": 267.9,
-        "aqi": 346,
-        "category": "Very Poor"
+        "target_date": "2026-12-18",
+        "pm25": 106.5,
+        "lo": 68.9,
+        "hi": 133.0,
+        "aqi": 255,
+        "category": "Poor"
       },
       "yesterday": null,
       "comparison": {
-        "id": "cigarettes_day",
-        "text": "Breathing Delhi air today = smoking 8 cigarettes. No lighter needed.",
-        "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence (Richard A. Muller and Elizabeth A. Muller)",
-        "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
-        "caveat": "A rule of thumb comparing health effects, not identical smoke. The authors call it a rough estimate, and unlike smoking, polluted air is breathed by everyone including kids."
+        "id": "loni_rank",
+        "text": "The most polluted city on Earth in the 2025 IQAir report is Loni, in Delhi NCR: 112.5 ug/m3 average, 22x the WHO limit. All 25 worst cities were in India, Pakistan and China.",
+        "source_name": "IQAir, 2025 World Air Quality Report press release",
+        "source_url": "https://www.iqair.com/newsroom/waqr-2025-pr",
+        "caveat": "IQAir rankings blend government and low-cost sensor data and only cover cities that measure at all. Plenty of unmonitored places never make the list."
       }
     },
     "mumbai": {
       "name": "Mumbai",
       "now": {
-        "pm25": 95.8,
-        "source": "latest daily (cams)",
-        "last_update": "2026-12-01"
+        "pm25": 118.5,
+        "source": "cpcb",
+        "last_update": "17-12-2026 07:00:00"
+      },
+      "today": {
+        "target_date": "2026-12-17",
+        "pm25": 68.9,
+        "lo": 49.3,
+        "hi": 78.3,
+        "aqi": 130,
+        "category": "Moderate"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-18",
+        "pm25": 65.4,
+        "lo": 50.1,
+        "hi": 80.9,
+        "aqi": 119,
+        "category": "Moderate"
       },
       "yesterday": null,
       "comparison": {
@@ -53,25 +69,25 @@
     "pune": {
       "name": "Pune",
       "now": {
-        "pm25": 54.7,
-        "source": "latest daily (cams)",
-        "last_update": "2026-12-01"
+        "pm25": 135.0,
+        "source": "cpcb",
+        "last_update": "17-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-02",
-        "pm25": 49.2,
-        "lo": 41.4,
-        "hi": 62.8,
-        "aqi": 82,
+        "target_date": "2026-12-17",
+        "pm25": 58.0,
+        "lo": 45.4,
+        "hi": 65.1,
+        "aqi": 97,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-03",
-        "pm25": 51.5,
-        "lo": 40.8,
-        "hi": 67.2,
-        "aqi": 86,
-        "category": "Satisfactory"
+        "target_date": "2026-12-18",
+        "pm25": 60.3,
+        "lo": 42.6,
+        "hi": 68.5,
+        "aqi": 102,
+        "category": "Moderate"
       },
       "yesterday": null,
       "comparison": {
@@ -85,40 +101,56 @@
     "bengaluru": {
       "name": "Bengaluru",
       "now": {
-        "pm25": 23.7,
-        "source": "latest daily (cams)",
-        "last_update": "2026-12-01"
+        "pm25": 64.0,
+        "source": "cpcb",
+        "last_update": "17-12-2026 07:00:00"
+      },
+      "today": {
+        "target_date": "2026-12-17",
+        "pm25": 25.8,
+        "lo": 19.7,
+        "hi": 39.9,
+        "aqi": 43,
+        "category": "Good"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-18",
+        "pm25": 25.9,
+        "lo": 21.1,
+        "hi": 40.3,
+        "aqi": 43,
+        "category": "Good"
       },
       "yesterday": null,
       "comparison": {
-        "id": "cigarettes_week",
-        "text": "A week of air like this = 7.5 cigarettes. Your lungs are keeping the receipts.",
-        "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence",
-        "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
-        "caveat": "Extends the Berkeley Earth per-day rule of thumb across a week at the same level. Real weeks vary day to day."
+        "id": "aqli_life_years",
+        "text": "Live with this air permanently and it prices out at about 6 years of life expectancy. That is the math, not a mood.",
+        "source_name": "AQLI methodology (Ebenstein et al. 2017), University of Chicago EPIC",
+        "source_url": "https://aqli.epic.uchicago.edu/about/methodology",
+        "caveat": "The AQLI conversion (0.98 years per 10 ug/m3) applies to sustained lifetime exposure, so this is what today's level would cost if it were your permanent normal, not the cost of one bad day."
       }
     },
     "nashik": {
       "name": "Nashik",
       "now": {
-        "pm25": 51.6,
-        "source": "latest daily (cams)",
-        "last_update": "2026-12-01"
+        "pm25": 95.0,
+        "source": "cpcb",
+        "last_update": "17-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-02",
-        "pm25": 50.7,
-        "lo": 37.7,
-        "hi": 59.2,
-        "aqi": 85,
+        "target_date": "2026-12-17",
+        "pm25": 47.9,
+        "lo": 40.6,
+        "hi": 64.9,
+        "aqi": 80,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-03",
-        "pm25": 48.8,
-        "lo": 42.5,
-        "hi": 59.7,
-        "aqi": 82,
+        "target_date": "2026-12-18",
+        "pm25": 48.3,
+        "lo": 37.0,
+        "hi": 66.1,
+        "aqi": 81,
         "category": "Satisfactory"
       },
       "yesterday": null,
