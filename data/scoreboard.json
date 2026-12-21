@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:24:42Z",
+  "generated_at": "2026-12-21T01:09:07Z",
   "season_window_days": 90,
   "definition": "Season accuracy = 100 - MAPE of graded 48h (lead 2) predictions with target dates in the trailing 90 days. Band target: 80 percent coverage. Full definition in the README.",
   "cities": {
@@ -7,19 +7,19 @@
       "name": "Delhi",
       "season": {
         "lead2": {
-          "n": 8,
-          "mae": 23.3,
-          "mape": 36.5,
-          "accuracy": 63.5,
-          "baseline_mae": 25.6,
-          "band_coverage": 75.0
+          "n": 7,
+          "mae": 26.6,
+          "mape": 41.7,
+          "accuracy": 58.3,
+          "baseline_mae": 27.2,
+          "band_coverage": 71.4
         },
         "lead1": {
           "n": 8,
-          "mae": 21.0,
-          "mape": 36.3,
-          "accuracy": 63.7,
-          "baseline_mae": 18.6,
+          "mae": 21.2,
+          "mape": 34.7,
+          "accuracy": 65.3,
+          "baseline_mae": 23.1,
           "band_coverage": 87.5
         }
       },
@@ -33,12 +33,12 @@
           "band_coverage": 66.7
         },
         "lead1": {
-          "n": 31,
-          "mae": 14.8,
-          "mape": 26.3,
-          "accuracy": 73.7,
-          "baseline_mae": 16.4,
-          "band_coverage": 80.6
+          "n": 32,
+          "mae": 15.1,
+          "mape": 26.1,
+          "accuracy": 73.9,
+          "baseline_mae": 17.2,
+          "band_coverage": 81.2
         }
       }
     },
@@ -54,12 +54,12 @@
           "band_coverage": 50.0
         },
         "lead1": {
-          "n": 2,
-          "mae": 6.8,
-          "mape": 14.3,
-          "accuracy": 85.7,
-          "baseline_mae": 14.2,
-          "band_coverage": 50.0
+          "n": 3,
+          "mae": 10.4,
+          "mape": 16.5,
+          "accuracy": 83.5,
+          "baseline_mae": 15.3,
+          "band_coverage": 66.7
         }
       },
       "all_time": {
@@ -72,12 +72,12 @@
           "band_coverage": 50.0
         },
         "lead1": {
-          "n": 2,
-          "mae": 6.8,
-          "mape": 14.3,
-          "accuracy": 85.7,
-          "baseline_mae": 14.2,
-          "band_coverage": 50.0
+          "n": 3,
+          "mae": 10.4,
+          "mape": 16.5,
+          "accuracy": 83.5,
+          "baseline_mae": 15.3,
+          "band_coverage": 66.7
         }
       }
     },
@@ -85,19 +85,19 @@
       "name": "Pune",
       "season": {
         "lead2": {
-          "n": 8,
-          "mae": 6.5,
-          "mape": 23.1,
-          "accuracy": 76.9,
-          "baseline_mae": 7.7,
+          "n": 7,
+          "mae": 6.0,
+          "mape": 20.3,
+          "accuracy": 79.7,
+          "baseline_mae": 7.1,
           "band_coverage": 100.0
         },
         "lead1": {
           "n": 8,
-          "mae": 5.2,
-          "mape": 15.0,
-          "accuracy": 85.0,
-          "baseline_mae": 7.4,
+          "mae": 6.1,
+          "mape": 16.4,
+          "accuracy": 83.6,
+          "baseline_mae": 8.5,
           "band_coverage": 87.5
         }
       },
@@ -111,12 +111,12 @@
           "band_coverage": 76.7
         },
         "lead1": {
-          "n": 31,
-          "mae": 3.3,
-          "mape": 32.2,
-          "accuracy": 67.8,
-          "baseline_mae": 3.4,
-          "band_coverage": 77.4
+          "n": 32,
+          "mae": 3.4,
+          "mape": 31.6,
+          "accuracy": 68.4,
+          "baseline_mae": 3.7,
+          "band_coverage": 78.1
         }
       }
     },
@@ -132,12 +132,12 @@
           "band_coverage": 100.0
         },
         "lead1": {
-          "n": 2,
-          "mae": 7.1,
-          "mape": 24.6,
-          "accuracy": 75.4,
-          "baseline_mae": 6.8,
-          "band_coverage": 50.0
+          "n": 3,
+          "mae": 11.8,
+          "mape": 30.5,
+          "accuracy": 69.5,
+          "baseline_mae": 11.3,
+          "band_coverage": 33.3
         }
       },
       "all_time": {
@@ -150,12 +150,12 @@
           "band_coverage": 100.0
         },
         "lead1": {
-          "n": 2,
-          "mae": 7.1,
-          "mape": 24.6,
-          "accuracy": 75.4,
-          "baseline_mae": 6.8,
-          "band_coverage": 50.0
+          "n": 3,
+          "mae": 11.8,
+          "mape": 30.5,
+          "accuracy": 69.5,
+          "baseline_mae": 11.3,
+          "band_coverage": 33.3
         }
       }
     },
@@ -163,19 +163,19 @@
       "name": "Nashik",
       "season": {
         "lead2": {
-          "n": 8,
-          "mae": 7.3,
-          "mape": 28.6,
-          "accuracy": 71.4,
+          "n": 7,
+          "mae": 7.6,
+          "mape": 29.5,
+          "accuracy": 70.5,
           "baseline_mae": 11.8,
-          "band_coverage": 62.5
+          "band_coverage": 57.1
         },
         "lead1": {
           "n": 8,
-          "mae": 6.6,
-          "mape": 26.9,
-          "accuracy": 73.1,
-          "baseline_mae": 7.3,
+          "mae": 6.3,
+          "mape": 24.8,
+          "accuracy": 75.2,
+          "baseline_mae": 8.3,
           "band_coverage": 62.5
         }
       },
@@ -189,12 +189,12 @@
           "band_coverage": 40.0
         },
         "lead1": {
-          "n": 31,
+          "n": 32,
           "mae": 3.6,
-          "mape": 35.3,
-          "accuracy": 64.7,
-          "baseline_mae": 3.6,
-          "band_coverage": 41.9
+          "mape": 34.5,
+          "accuracy": 65.5,
+          "baseline_mae": 3.8,
+          "band_coverage": 43.8
         }
       }
     }

@@ -1,116 +1,76 @@
 {
-  "generated_at": "2026-12-20T00:24:54Z",
-  "date_ist": "2026-12-20",
+  "generated_at": "2026-12-21T01:11:04Z",
+  "date_ist": "2026-12-21",
   "cities": {
     "delhi": {
       "name": "Delhi",
       "now": {
-        "pm25": 93.0,
+        "pm25": 135.1,
         "source": "latest daily (cams)",
-        "last_update": "2026-12-19"
+        "last_update": "2026-12-20"
       },
       "today": {
-        "target_date": "2026-12-20",
-        "pm25": 111.7,
-        "lo": 86.8,
-        "hi": 160.9,
-        "aqi": 273,
-        "category": "Poor"
+        "target_date": "2026-12-21",
+        "pm25": 141.4,
+        "lo": 85.7,
+        "hi": 176.2,
+        "aqi": 317,
+        "category": "Very Poor"
       },
       "tomorrow": {
-        "target_date": "2026-12-21",
-        "pm25": 119.9,
-        "lo": 87.0,
-        "hi": 161.6,
-        "aqi": 300,
-        "category": "Poor"
+        "target_date": "2026-12-22",
+        "pm25": 176.3,
+        "lo": 101.1,
+        "hi": 195.6,
+        "aqi": 344,
+        "category": "Very Poor"
       },
       "yesterday": {
-        "target_date": "2026-12-19",
-        "lead_days": 2,
-        "predicted": 165.2,
-        "actual": 93.0,
-        "pct_error": 77.6,
-        "in_band": false,
+        "target_date": "2026-12-20",
+        "lead_days": 1,
+        "predicted": 111.7,
+        "actual": 135.1,
+        "pct_error": 17.3,
+        "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "who_daily_multiple",
-        "text": "That is 6x the WHO daily safe limit. The limit is 15. We are not close.",
-        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 24-hour average 15 ug/m3)",
+        "id": "who_annual_multiple",
+        "text": "If every day were like today, you would live at 27x the WHO annual safe level.",
+        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 annual average 5 ug/m3)",
         "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
-        "caveat": "WHO guidelines are health-based targets, not legal limits. India's own national standard (60 ug/m3 for 24h PM2.5) is four times looser."
+        "caveat": "Compares one day against an annual guideline, so it describes a hypothetical year of days like today, not your actual annual exposure."
       }
     },
     "mumbai": {
       "name": "Mumbai",
       "now": {
-        "pm25": 65.3,
+        "pm25": 82.7,
         "source": "latest daily (cams)",
-        "last_update": "2026-12-19"
+        "last_update": "2026-12-20"
       },
       "today": {
-        "target_date": "2026-12-20",
-        "pm25": 65.3,
-        "lo": 49.6,
-        "hi": 181.5,
-        "aqi": 118,
+        "target_date": "2026-12-21",
+        "pm25": 74.4,
+        "lo": 53.2,
+        "hi": 106.0,
+        "aqi": 148,
         "category": "Moderate"
       },
       "tomorrow": {
-        "target_date": "2026-12-21",
-        "pm25": 68.1,
-        "lo": 48.2,
-        "hi": 180.4,
-        "aqi": 128,
+        "target_date": "2026-12-22",
+        "pm25": 70.0,
+        "lo": 53.7,
+        "hi": 108.4,
+        "aqi": 134,
         "category": "Moderate"
       },
       "yesterday": {
-        "target_date": "2026-12-19",
-        "lead_days": 2,
-        "predicted": 65.1,
-        "actual": 65.3,
-        "pct_error": 0.3,
-        "in_band": true,
-        "obs_source": "cams"
-      },
-      "comparison": {
-        "id": "n95_works",
-        "text": "A NIOSH N95 removes at least 95 percent of airborne particles when it seals to your face. On days like this, it is not paranoia, it is arithmetic.",
-        "source_name": "CDC NIOSH, Proper N95 Respirator Use (Science Bulletin)",
-        "source_url": "https://www.cdc.gov/niosh/bulletin/2020/n95-preparedness.html",
-        "caveat": "The 95 percent is the certified filter performance with a proper seal. Beards, gaps and surgical masks do not deliver it."
-      }
-    },
-    "pune": {
-      "name": "Pune",
-      "now": {
-        "pm25": 50.3,
-        "source": "latest daily (cams)",
-        "last_update": "2026-12-19"
-      },
-      "today": {
         "target_date": "2026-12-20",
-        "pm25": 55.0,
-        "lo": 38.1,
-        "hi": 72.0,
-        "aqi": 92,
-        "category": "Satisfactory"
-      },
-      "tomorrow": {
-        "target_date": "2026-12-21",
-        "pm25": 51.1,
-        "lo": 35.7,
-        "hi": 73.7,
-        "aqi": 86,
-        "category": "Satisfactory"
-      },
-      "yesterday": {
-        "target_date": "2026-12-19",
-        "lead_days": 2,
-        "predicted": 64.0,
-        "actual": 50.3,
-        "pct_error": 27.2,
+        "lead_days": 1,
+        "predicted": 65.3,
+        "actual": 82.7,
+        "pct_error": 21.0,
         "in_band": true,
         "obs_source": "cams"
       },
@@ -122,35 +82,35 @@
         "caveat": "Direct WHO statements: children 'breathe more rapidly than adults and so absorb more pollutants' and 'live closer to the ground, where some pollutants reach peak concentrations'."
       }
     },
-    "bengaluru": {
-      "name": "Bengaluru",
+    "pune": {
+      "name": "Pune",
       "now": {
-        "pm25": 30.3,
+        "pm25": 62.7,
         "source": "latest daily (cams)",
-        "last_update": "2026-12-19"
+        "last_update": "2026-12-20"
       },
       "today": {
-        "target_date": "2026-12-20",
-        "pm25": 29.2,
-        "lo": 23.0,
-        "hi": 37.2,
-        "aqi": 49,
-        "category": "Good"
+        "target_date": "2026-12-21",
+        "pm25": 53.5,
+        "lo": 43.2,
+        "hi": 67.0,
+        "aqi": 89,
+        "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-21",
-        "pm25": 30.4,
-        "lo": 23.9,
-        "hi": 38.8,
-        "aqi": 52,
+        "target_date": "2026-12-22",
+        "pm25": 55.1,
+        "lo": 44.4,
+        "hi": 69.7,
+        "aqi": 92,
         "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-19",
-        "lead_days": 2,
-        "predicted": 21.8,
-        "actual": 30.3,
-        "pct_error": 28.1,
+        "target_date": "2026-12-20",
+        "lead_days": 1,
+        "predicted": 55.0,
+        "actual": 62.7,
+        "pct_error": 12.3,
         "in_band": true,
         "obs_source": "cams"
       },
@@ -162,35 +122,35 @@
         "caveat": "A modeled global estimate for 2019, the latest WHO headline figure, with uncertainty in the millions."
       }
     },
-    "nashik": {
-      "name": "Nashik",
+    "bengaluru": {
+      "name": "Bengaluru",
       "now": {
-        "pm25": 34.5,
+        "pm25": 50.5,
         "source": "latest daily (cams)",
-        "last_update": "2026-12-19"
+        "last_update": "2026-12-20"
       },
       "today": {
-        "target_date": "2026-12-20",
-        "pm25": 39.7,
-        "lo": 30.8,
-        "hi": 48.0,
-        "aqi": 67,
+        "target_date": "2026-12-21",
+        "pm25": 34.6,
+        "lo": 25.9,
+        "hi": 42.7,
+        "aqi": 58,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-21",
-        "pm25": 40.4,
-        "lo": 25.6,
-        "hi": 49.9,
-        "aqi": 68,
+        "target_date": "2026-12-22",
+        "pm25": 32.9,
+        "lo": 24.0,
+        "hi": 41.8,
+        "aqi": 56,
         "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-19",
-        "lead_days": 2,
-        "predicted": 44.4,
-        "actual": 34.5,
-        "pct_error": 28.7,
+        "target_date": "2026-12-20",
+        "lead_days": 1,
+        "predicted": 29.2,
+        "actual": 50.5,
+        "pct_error": 42.2,
         "in_band": false,
         "obs_source": "cams"
       },
@@ -200,6 +160,46 @@
         "source_name": "WHO fact sheet, Ambient (outdoor) air quality and health",
         "source_url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
         "caveat": "WHO's breakdown of premature deaths linked to outdoor air pollution: 68 percent ischaemic heart disease and stroke, 14 percent COPD, 14 percent acute lower respiratory infection, 4 percent lung cancer."
+      }
+    },
+    "nashik": {
+      "name": "Nashik",
+      "now": {
+        "pm25": 43.9,
+        "source": "latest daily (cams)",
+        "last_update": "2026-12-20"
+      },
+      "today": {
+        "target_date": "2026-12-21",
+        "pm25": 45.5,
+        "lo": 33.9,
+        "hi": 57.5,
+        "aqi": 76,
+        "category": "Satisfactory"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-22",
+        "pm25": 44.7,
+        "lo": 30.3,
+        "hi": 56.4,
+        "aqi": 75,
+        "category": "Satisfactory"
+      },
+      "yesterday": {
+        "target_date": "2026-12-20",
+        "lead_days": 1,
+        "predicted": 39.7,
+        "actual": 43.9,
+        "pct_error": 9.6,
+        "in_band": true,
+        "obs_source": "cams"
+      },
+      "comparison": {
+        "id": "loni_rank",
+        "text": "The most polluted city on Earth in the 2025 IQAir report is Loni, in Delhi NCR: 112.5 ug/m3 average, 22x the WHO limit. All 25 worst cities were in India, Pakistan and China.",
+        "source_name": "IQAir, 2025 World Air Quality Report press release",
+        "source_url": "https://www.iqair.com/newsroom/waqr-2025-pr",
+        "caveat": "IQAir rankings blend government and low-cost sensor data and only cover cities that measure at all. Plenty of unmonitored places never make the list."
       }
     }
   }
