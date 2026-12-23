@@ -1,205 +1,205 @@
 {
-  "generated_at": "2026-12-22T03:17:13Z",
-  "date_ist": "2026-12-22",
+  "generated_at": "2026-12-23T02:11:06Z",
+  "date_ist": "2026-12-23",
   "cities": {
     "delhi": {
       "name": "Delhi",
       "now": {
-        "pm25": 346.0,
+        "pm25": 332.0,
         "source": "cpcb",
-        "last_update": "22-12-2026 08:00:00"
+        "last_update": "23-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-22",
-        "pm25": 194.3,
-        "lo": 122.5,
-        "hi": 247.6,
-        "aqi": 358,
+        "target_date": "2026-12-23",
+        "pm25": 254.7,
+        "lo": 139.8,
+        "hi": 318.7,
+        "aqi": 403,
+        "category": "Severe"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-24",
+        "pm25": 190.9,
+        "lo": 117.1,
+        "hi": 249.3,
+        "aqi": 355,
         "category": "Very Poor"
       },
-      "tomorrow": {
-        "target_date": "2026-12-23",
-        "pm25": 196.8,
-        "lo": 126.2,
-        "hi": 272.5,
-        "aqi": 359,
-        "category": "Very Poor"
-      },
       "yesterday": {
-        "target_date": "2026-12-21",
-        "lead_days": 1,
-        "predicted": 141.4,
-        "actual": 191.5,
-        "pct_error": 26.2,
-        "in_band": false,
-        "obs_source": "cams"
-      },
-      "comparison": {
-        "id": "cross_city",
-        "text": "Delhi today is 7.5x the air of Bengaluru, the cleanest city we track. Same country, different lungs.",
-        "source_name": "VAYU same-day observations (this repository)",
-        "source_url": "https://github.com/shamathakur77/vayu",
-        "caveat": "Same-day comparison across the five tracked cities using the same measurement rule for each. Only shown when the ratio is at least 1.5."
-      }
-    },
-    "mumbai": {
-      "name": "Mumbai",
-      "now": {
-        "pm25": 121.0,
-        "source": "cpcb",
-        "last_update": "22-12-2026 08:00:00"
-      },
-      "today": {
         "target_date": "2026-12-22",
-        "pm25": 75.3,
-        "lo": 56.9,
-        "hi": 83.4,
-        "aqi": 151,
-        "category": "Moderate"
-      },
-      "tomorrow": {
-        "target_date": "2026-12-23",
-        "pm25": 77.6,
-        "lo": 56.6,
-        "hi": 85.9,
-        "aqi": 159,
-        "category": "Moderate"
-      },
-      "yesterday": {
-        "target_date": "2026-12-21",
         "lead_days": 1,
-        "predicted": 74.4,
-        "actual": 78.5,
-        "pct_error": 5.2,
-        "in_band": true,
-        "obs_source": "cams"
-      },
-      "comparison": {
-        "id": "archive_worst_season",
-        "text": "Worst day this season so far: 97 ug/m3 on 2026-11-30. Today is close to that. Receipts in the repo.",
-        "source_name": "VAYU archive (this repository's observation files)",
-        "source_url": "https://github.com/shamathakur77/vayu",
-        "caveat": "Computed from this project's own logged observations, which start when the project started. Git history is the proof."
-      }
-    },
-    "pune": {
-      "name": "Pune",
-      "now": {
-        "pm25": 206.0,
-        "source": "cpcb",
-        "last_update": "22-12-2026 08:00:00"
-      },
-      "today": {
-        "target_date": "2026-12-22",
-        "pm25": 53.3,
-        "lo": 41.7,
-        "hi": 68.7,
-        "aqi": 89,
-        "category": "Satisfactory"
-      },
-      "tomorrow": {
-        "target_date": "2026-12-23",
-        "pm25": 52.7,
-        "lo": 40.4,
-        "hi": 68.3,
-        "aqi": 88,
-        "category": "Satisfactory"
-      },
-      "yesterday": {
-        "target_date": "2026-12-21",
-        "lead_days": 1,
-        "predicted": 53.5,
-        "actual": 51.9,
-        "pct_error": 3.1,
-        "in_band": true,
-        "obs_source": "cams"
-      },
-      "comparison": {
-        "id": "archive_percentile",
-        "text": "Today's air is worse than 100 percent of days this season in Pune. Ranked, logged, versioned.",
-        "source_name": "VAYU archive (this repository's observation files)",
-        "source_url": "https://github.com/shamathakur77/vayu",
-        "caveat": "Season means the trailing 90 days of this project's own observations. Small archive early on means noisy percentiles, and the repo shows exactly how small."
-      }
-    },
-    "bengaluru": {
-      "name": "Bengaluru",
-      "now": {
-        "pm25": 106.5,
-        "source": "cpcb",
-        "last_update": "22-12-2026 08:00:00"
-      },
-      "today": {
-        "target_date": "2026-12-22",
-        "pm25": 34.8,
-        "lo": 29.1,
-        "hi": 42.1,
-        "aqi": 59,
-        "category": "Satisfactory"
-      },
-      "tomorrow": {
-        "target_date": "2026-12-23",
-        "pm25": 40.0,
-        "lo": 28.2,
-        "hi": 42.8,
-        "aqi": 67,
-        "category": "Satisfactory"
-      },
-      "yesterday": {
-        "target_date": "2026-12-21",
-        "lead_days": 1,
-        "predicted": 34.6,
-        "actual": 45.1,
-        "pct_error": 23.3,
-        "in_band": false,
-        "obs_source": "cams"
-      },
-      "comparison": {
-        "id": "loni_rank",
-        "text": "The most polluted city on Earth in the 2025 IQAir report is Loni, in Delhi NCR: 112.5 ug/m3 average, 22x the WHO limit. All 25 worst cities were in India, Pakistan and China.",
-        "source_name": "IQAir, 2025 World Air Quality Report press release",
-        "source_url": "https://www.iqair.com/newsroom/waqr-2025-pr",
-        "caveat": "IQAir rankings blend government and low-cost sensor data and only cover cities that measure at all. Plenty of unmonitored places never make the list."
-      }
-    },
-    "nashik": {
-      "name": "Nashik",
-      "now": {
-        "pm25": 104.0,
-        "source": "cpcb",
-        "last_update": "22-12-2026 08:00:00"
-      },
-      "today": {
-        "target_date": "2026-12-22",
-        "pm25": 56.1,
-        "lo": 38.2,
-        "hi": 63.1,
-        "aqi": 94,
-        "category": "Satisfactory"
-      },
-      "tomorrow": {
-        "target_date": "2026-12-23",
-        "pm25": 57.2,
-        "lo": 35.7,
-        "hi": 67.5,
-        "aqi": 95,
-        "category": "Satisfactory"
-      },
-      "yesterday": {
-        "target_date": "2026-12-21",
-        "lead_days": 1,
-        "predicted": 45.5,
-        "actual": 56.5,
-        "pct_error": 19.5,
+        "predicted": 194.3,
+        "actual": 232.8,
+        "pct_error": 16.5,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
         "id": "cigarettes_day",
-        "text": "Breathing Nashik air today = smoking 4.5 cigarettes. No lighter needed.",
+        "text": "Breathing Delhi air today = smoking 15 cigarettes. No lighter needed.",
         "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence (Richard A. Muller and Elizabeth A. Muller)",
         "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
         "caveat": "A rule of thumb comparing health effects, not identical smoke. The authors call it a rough estimate, and unlike smoking, polluted air is breathed by everyone including kids."
+      }
+    },
+    "mumbai": {
+      "name": "Mumbai",
+      "now": {
+        "pm25": 138.0,
+        "source": "cpcb",
+        "last_update": "23-12-2026 07:00:00"
+      },
+      "today": {
+        "target_date": "2026-12-23",
+        "pm25": 74.8,
+        "lo": 61.1,
+        "hi": 75.8,
+        "aqi": 150,
+        "category": "Moderate"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-24",
+        "pm25": 76.6,
+        "lo": 61.4,
+        "hi": 81.6,
+        "aqi": 156,
+        "category": "Moderate"
+      },
+      "yesterday": {
+        "target_date": "2026-12-22",
+        "lead_days": 1,
+        "predicted": 75.3,
+        "actual": 67.7,
+        "pct_error": 11.2,
+        "in_band": true,
+        "obs_source": "cams"
+      },
+      "comparison": {
+        "id": "archive_percentile",
+        "text": "Today's air is worse than 100 percent of days this season in Mumbai. Ranked, logged, versioned.",
+        "source_name": "VAYU archive (this repository's observation files)",
+        "source_url": "https://github.com/shamathakur77/vayu",
+        "caveat": "Season means the trailing 90 days of this project's own observations. Small archive early on means noisy percentiles, and the repo shows exactly how small."
+      }
+    },
+    "pune": {
+      "name": "Pune",
+      "now": {
+        "pm25": 213.0,
+        "source": "cpcb",
+        "last_update": "23-12-2026 07:00:00"
+      },
+      "today": {
+        "target_date": "2026-12-23",
+        "pm25": 49.9,
+        "lo": 34.6,
+        "hi": 63.8,
+        "aqi": 84,
+        "category": "Satisfactory"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-24",
+        "pm25": 50.2,
+        "lo": 38.6,
+        "hi": 69.7,
+        "aqi": 84,
+        "category": "Satisfactory"
+      },
+      "yesterday": {
+        "target_date": "2026-12-22",
+        "lead_days": 1,
+        "predicted": 53.3,
+        "actual": 44.5,
+        "pct_error": 19.8,
+        "in_band": true,
+        "obs_source": "cams"
+      },
+      "comparison": {
+        "id": "cross_city",
+        "text": "Pune today is 5.5x the air of Bengaluru, the cleanest city we track. Same country, different lungs.",
+        "source_name": "VAYU same-day observations (this repository)",
+        "source_url": "https://github.com/shamathakur77/vayu",
+        "caveat": "Same-day comparison across the five tracked cities using the same measurement rule for each. Only shown when the ratio is at least 1.5."
+      }
+    },
+    "bengaluru": {
+      "name": "Bengaluru",
+      "now": {
+        "pm25": 80.0,
+        "source": "cpcb",
+        "last_update": "23-12-2026 07:00:00"
+      },
+      "today": {
+        "target_date": "2026-12-23",
+        "pm25": 37.6,
+        "lo": 28.4,
+        "hi": 43.2,
+        "aqi": 63,
+        "category": "Satisfactory"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-24",
+        "pm25": 35.5,
+        "lo": 26.0,
+        "hi": 43.1,
+        "aqi": 60,
+        "category": "Satisfactory"
+      },
+      "yesterday": {
+        "target_date": "2026-12-22",
+        "lead_days": 1,
+        "predicted": 34.8,
+        "actual": 39.1,
+        "pct_error": 11.0,
+        "in_band": true,
+        "obs_source": "cams"
+      },
+      "comparison": {
+        "id": "n95_works",
+        "text": "A NIOSH N95 removes at least 95 percent of airborne particles when it seals to your face. On days like this, it is not paranoia, it is arithmetic.",
+        "source_name": "CDC NIOSH, Proper N95 Respirator Use (Science Bulletin)",
+        "source_url": "https://www.cdc.gov/niosh/bulletin/2020/n95-preparedness.html",
+        "caveat": "The 95 percent is the certified filter performance with a proper seal. Beards, gaps and surgical masks do not deliver it."
+      }
+    },
+    "nashik": {
+      "name": "Nashik",
+      "now": {
+        "pm25": 176.5,
+        "source": "cpcb",
+        "last_update": "23-12-2026 07:00:00"
+      },
+      "today": {
+        "target_date": "2026-12-23",
+        "pm25": 48.3,
+        "lo": 36.4,
+        "hi": 62.5,
+        "aqi": 81,
+        "category": "Satisfactory"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-24",
+        "pm25": 43.9,
+        "lo": 33.4,
+        "hi": 59.9,
+        "aqi": 74,
+        "category": "Satisfactory"
+      },
+      "yesterday": {
+        "target_date": "2026-12-22",
+        "lead_days": 1,
+        "predicted": 56.1,
+        "actual": 51.2,
+        "pct_error": 9.6,
+        "in_band": true,
+        "obs_source": "cams"
+      },
+      "comparison": {
+        "id": "cigarettes_week",
+        "text": "A week of air like this = 56 cigarettes. Your lungs are keeping the receipts.",
+        "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence",
+        "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
+        "caveat": "Extends the Berkeley Earth per-day rule of thumb across a week at the same level. Real weeks vary day to day."
       }
     }
   }
