@@ -1,205 +1,205 @@
 {
-  "generated_at": "2026-12-24T02:18:19Z",
-  "date_ist": "2026-12-24",
+  "generated_at": "2026-12-25T02:15:37Z",
+  "date_ist": "2026-12-25",
   "cities": {
     "delhi": {
       "name": "Delhi",
       "now": {
-        "pm25": 383.0,
+        "pm25": 367.0,
         "source": "cpcb",
-        "last_update": "24-12-2026 07:00:00"
+        "last_update": "25-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-24",
-        "pm25": 206.7,
-        "lo": 132.0,
-        "hi": 280.3,
-        "aqi": 367,
+        "target_date": "2026-12-25",
+        "pm25": 178.3,
+        "lo": 115.8,
+        "hi": 226.3,
+        "aqi": 345,
         "category": "Very Poor"
       },
       "tomorrow": {
-        "target_date": "2026-12-25",
-        "pm25": 195.7,
-        "lo": 102.0,
-        "hi": 250.3,
-        "aqi": 359,
+        "target_date": "2026-12-26",
+        "pm25": 140.4,
+        "lo": 78.5,
+        "hi": 176.4,
+        "aqi": 317,
         "category": "Very Poor"
       },
       "yesterday": {
-        "target_date": "2026-12-23",
+        "target_date": "2026-12-24",
         "lead_days": 1,
-        "predicted": 254.7,
-        "actual": 312.0,
-        "pct_error": 18.4,
+        "predicted": 206.7,
+        "actual": 182.1,
+        "pct_error": 13.5,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "cigarettes_week",
-        "text": "A week of air like this = 122 cigarettes. Your lungs are keeping the receipts.",
+        "id": "pack_day",
+        "text": "Today is 0.8 of a full pack of cigarettes, just from breathing.",
         "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence",
         "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
-        "caveat": "Extends the Berkeley Earth per-day rule of thumb across a week at the same level. Real weeks vary day to day."
+        "caveat": "Derived from the Berkeley Earth rule (22 ug/m3 per cigarette, 20 per pack). Only shown on days above 220 ug/m3, where pack math stops being hyperbole."
       }
     },
     "mumbai": {
       "name": "Mumbai",
       "now": {
-        "pm25": 148.0,
+        "pm25": 141.0,
         "source": "cpcb",
-        "last_update": "24-12-2026 07:00:00"
+        "last_update": "25-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-24",
-        "pm25": 69.7,
-        "lo": 59.1,
-        "hi": 106.8,
-        "aqi": 133,
+        "target_date": "2026-12-25",
+        "pm25": 60.7,
+        "lo": 45.3,
+        "hi": 74.9,
+        "aqi": 103,
         "category": "Moderate"
       },
       "tomorrow": {
-        "target_date": "2026-12-25",
-        "pm25": 70.0,
-        "lo": 55.3,
-        "hi": 104.3,
-        "aqi": 134,
-        "category": "Moderate"
+        "target_date": "2026-12-26",
+        "pm25": 52.3,
+        "lo": 40.9,
+        "hi": 68.2,
+        "aqi": 87,
+        "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-23",
-        "lead_days": 1,
-        "predicted": 74.8,
-        "actual": 64.2,
-        "pct_error": 16.5,
-        "in_band": true,
-        "obs_source": "cams"
-      },
-      "comparison": {
-        "id": "cross_city",
-        "text": "Mumbai today is 4.5x the air of Bengaluru, the cleanest city we track. Same country, different lungs.",
-        "source_name": "VAYU same-day observations (this repository)",
-        "source_url": "https://github.com/shamathakur77/vayu",
-        "caveat": "Same-day comparison across the five tracked cities using the same measurement rule for each. Only shown when the ratio is at least 1.5."
-      }
-    },
-    "pune": {
-      "name": "Pune",
-      "now": {
-        "pm25": 149.0,
-        "source": "cpcb",
-        "last_update": "24-12-2026 07:00:00"
-      },
-      "today": {
         "target_date": "2026-12-24",
-        "pm25": 54.6,
-        "lo": 42.5,
-        "hi": 60.0,
-        "aqi": 91,
-        "category": "Satisfactory"
-      },
-      "tomorrow": {
-        "target_date": "2026-12-25",
-        "pm25": 54.9,
-        "lo": 42.3,
-        "hi": 64.7,
-        "aqi": 92,
-        "category": "Satisfactory"
-      },
-      "yesterday": {
-        "target_date": "2026-12-23",
         "lead_days": 1,
-        "predicted": 49.9,
-        "actual": 48.7,
-        "pct_error": 2.5,
-        "in_band": true,
+        "predicted": 69.7,
+        "actual": 53.3,
+        "pct_error": 30.8,
+        "in_band": false,
         "obs_source": "cams"
       },
       "comparison": {
         "id": "cigarettes_day",
-        "text": "Breathing Pune air today = smoking 7 cigarettes. No lighter needed.",
+        "text": "Breathing Mumbai air today = smoking 6.5 cigarettes. No lighter needed.",
         "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence (Richard A. Muller and Elizabeth A. Muller)",
         "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
         "caveat": "A rule of thumb comparing health effects, not identical smoke. The authors call it a rough estimate, and unlike smoking, polluted air is breathed by everyone including kids."
       }
     },
-    "bengaluru": {
-      "name": "Bengaluru",
+    "pune": {
+      "name": "Pune",
       "now": {
-        "pm25": 71.0,
+        "pm25": 139.5,
         "source": "cpcb",
-        "last_update": "24-12-2026 07:00:00"
+        "last_update": "25-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-24",
-        "pm25": 35.4,
-        "lo": 27.5,
-        "hi": 40.2,
-        "aqi": 60,
+        "target_date": "2026-12-25",
+        "pm25": 44.5,
+        "lo": 30.9,
+        "hi": 60.8,
+        "aqi": 75,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-25",
-        "pm25": 34.0,
-        "lo": 26.2,
-        "hi": 40.1,
-        "aqi": 58,
+        "target_date": "2026-12-26",
+        "pm25": 43.6,
+        "lo": 29.8,
+        "hi": 66.1,
+        "aqi": 73,
         "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-23",
+        "target_date": "2026-12-24",
         "lead_days": 1,
-        "predicted": 37.6,
-        "actual": 34.3,
-        "pct_error": 9.6,
+        "predicted": 54.6,
+        "actual": 35.0,
+        "pct_error": 56.0,
+        "in_band": false,
+        "obs_source": "cams"
+      },
+      "comparison": {
+        "id": "cigarettes_week",
+        "text": "A week of air like this = 44 cigarettes. Your lungs are keeping the receipts.",
+        "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence",
+        "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
+        "caveat": "Extends the Berkeley Earth per-day rule of thumb across a week at the same level. Real weeks vary day to day."
+      }
+    },
+    "bengaluru": {
+      "name": "Bengaluru",
+      "now": {
+        "pm25": 67.0,
+        "source": "cpcb",
+        "last_update": "25-12-2026 07:00:00"
+      },
+      "today": {
+        "target_date": "2026-12-25",
+        "pm25": 30.0,
+        "lo": 24.7,
+        "hi": 41.1,
+        "aqi": 50,
+        "category": "Good"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-26",
+        "pm25": 29.5,
+        "lo": 21.4,
+        "hi": 40.1,
+        "aqi": 49,
+        "category": "Good"
+      },
+      "yesterday": {
+        "target_date": "2026-12-24",
+        "lead_days": 1,
+        "predicted": 35.4,
+        "actual": 34.0,
+        "pct_error": 4.1,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "kids_breathe_faster",
-        "text": "Kids breathe faster than adults, so they absorb more of this per kilo. They also live closer to the ground, where some pollutants peak. WHO's words, not ours.",
-        "source_name": "WHO, More than 90% of the world's children breathe toxic air every day (2018)",
-        "source_url": "https://www.who.int/news/item/29-10-2018-more-than-90-of-the-worlds-children-breathe-toxic-air-every-day",
-        "caveat": "Direct WHO statements: children 'breathe more rapidly than adults and so absorb more pollutants' and 'live closer to the ground, where some pollutants reach peak concentrations'."
+        "id": "archive_worst_season",
+        "text": "Worst day this season so far: 50 ug/m3 on 2026-12-20. Today is close to that. Receipts in the repo.",
+        "source_name": "VAYU archive (this repository's observation files)",
+        "source_url": "https://github.com/shamathakur77/vayu",
+        "caveat": "Computed from this project's own logged observations, which start when the project started. Git history is the proof."
       }
     },
     "nashik": {
       "name": "Nashik",
       "now": {
-        "pm25": 122.0,
+        "pm25": 102.5,
         "source": "cpcb",
-        "last_update": "24-12-2026 07:00:00"
+        "last_update": "25-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-24",
-        "pm25": 53.4,
-        "lo": 39.3,
-        "hi": 62.3,
-        "aqi": 89,
+        "target_date": "2026-12-25",
+        "pm25": 47.7,
+        "lo": 31.4,
+        "hi": 54.0,
+        "aqi": 80,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-25",
-        "pm25": 60.9,
-        "lo": 34.7,
-        "hi": 67.1,
-        "aqi": 104,
-        "category": "Moderate"
+        "target_date": "2026-12-26",
+        "pm25": 46.2,
+        "lo": 30.9,
+        "hi": 53.7,
+        "aqi": 77,
+        "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-23",
+        "target_date": "2026-12-24",
         "lead_days": 1,
-        "predicted": 48.3,
-        "actual": 56.8,
-        "pct_error": 15.0,
+        "predicted": 53.4,
+        "actual": 39.3,
+        "pct_error": 35.9,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "who_daily_multiple",
-        "text": "That is 8x the WHO daily safe limit. The limit is 15. We are not close.",
-        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 24-hour average 15 ug/m3)",
+        "id": "who_annual_multiple",
+        "text": "If every day were like today, you would live at 20x the WHO annual safe level.",
+        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 annual average 5 ug/m3)",
         "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
-        "caveat": "WHO guidelines are health-based targets, not legal limits. India's own national standard (60 ug/m3 for 24h PM2.5) is four times looser."
+        "caveat": "Compares one day against an annual guideline, so it describes a hypothetical year of days like today, not your actual annual exposure."
       }
     }
   }
