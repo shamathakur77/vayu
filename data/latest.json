@@ -1,205 +1,205 @@
 {
-  "generated_at": "2026-12-25T02:15:37Z",
-  "date_ist": "2026-12-25",
+  "generated_at": "2026-12-26T02:10:47Z",
+  "date_ist": "2026-12-26",
   "cities": {
     "delhi": {
       "name": "Delhi",
       "now": {
-        "pm25": 367.0,
+        "pm25": 329.0,
         "source": "cpcb",
-        "last_update": "25-12-2026 07:00:00"
+        "last_update": "26-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-25",
-        "pm25": 178.3,
-        "lo": 115.8,
-        "hi": 226.3,
-        "aqi": 345,
-        "category": "Very Poor"
+        "target_date": "2026-12-26",
+        "pm25": 99.3,
+        "lo": 69.6,
+        "hi": 128.1,
+        "aqi": 232,
+        "category": "Poor"
       },
       "tomorrow": {
-        "target_date": "2026-12-26",
-        "pm25": 140.4,
-        "lo": 78.5,
-        "hi": 176.4,
-        "aqi": 317,
+        "target_date": "2026-12-27",
+        "pm25": 153.3,
+        "lo": 101.3,
+        "hi": 200.4,
+        "aqi": 326,
         "category": "Very Poor"
       },
       "yesterday": {
-        "target_date": "2026-12-24",
+        "target_date": "2026-12-25",
         "lead_days": 1,
-        "predicted": 206.7,
-        "actual": 182.1,
-        "pct_error": 13.5,
+        "predicted": 178.3,
+        "actual": 118.0,
+        "pct_error": 51.1,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "pack_day",
-        "text": "Today is 0.8 of a full pack of cigarettes, just from breathing.",
-        "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence",
-        "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
-        "caveat": "Derived from the Berkeley Earth rule (22 ug/m3 per cigarette, 20 per pack). Only shown on days above 220 ug/m3, where pack math stops being hyperbole."
+        "id": "who_daily_multiple",
+        "text": "That is 22x the WHO daily safe limit. The limit is 15. We are not close.",
+        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 24-hour average 15 ug/m3)",
+        "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
+        "caveat": "WHO guidelines are health-based targets, not legal limits. India's own national standard (60 ug/m3 for 24h PM2.5) is four times looser."
       }
     },
     "mumbai": {
       "name": "Mumbai",
       "now": {
-        "pm25": 141.0,
+        "pm25": 114.0,
         "source": "cpcb",
-        "last_update": "25-12-2026 07:00:00"
+        "last_update": "26-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-25",
-        "pm25": 60.7,
-        "lo": 45.3,
-        "hi": 74.9,
-        "aqi": 103,
-        "category": "Moderate"
-      },
-      "tomorrow": {
         "target_date": "2026-12-26",
-        "pm25": 52.3,
-        "lo": 40.9,
-        "hi": 68.2,
-        "aqi": 87,
-        "category": "Satisfactory"
-      },
-      "yesterday": {
-        "target_date": "2026-12-24",
-        "lead_days": 1,
-        "predicted": 69.7,
-        "actual": 53.3,
-        "pct_error": 30.8,
-        "in_band": false,
-        "obs_source": "cams"
-      },
-      "comparison": {
-        "id": "cigarettes_day",
-        "text": "Breathing Mumbai air today = smoking 6.5 cigarettes. No lighter needed.",
-        "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence (Richard A. Muller and Elizabeth A. Muller)",
-        "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
-        "caveat": "A rule of thumb comparing health effects, not identical smoke. The authors call it a rough estimate, and unlike smoking, polluted air is breathed by everyone including kids."
-      }
-    },
-    "pune": {
-      "name": "Pune",
-      "now": {
-        "pm25": 139.5,
-        "source": "cpcb",
-        "last_update": "25-12-2026 07:00:00"
-      },
-      "today": {
-        "target_date": "2026-12-25",
-        "pm25": 44.5,
-        "lo": 30.9,
-        "hi": 60.8,
-        "aqi": 75,
+        "pm25": 53.4,
+        "lo": 46.1,
+        "hi": 66.2,
+        "aqi": 89,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-26",
-        "pm25": 43.6,
-        "lo": 29.8,
-        "hi": 66.1,
-        "aqi": 73,
+        "target_date": "2026-12-27",
+        "pm25": 39.8,
+        "lo": 36.0,
+        "hi": 62.6,
+        "aqi": 67,
         "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-24",
+        "target_date": "2026-12-25",
         "lead_days": 1,
-        "predicted": 54.6,
-        "actual": 35.0,
-        "pct_error": 56.0,
-        "in_band": false,
+        "predicted": 60.7,
+        "actual": 55.4,
+        "pct_error": 9.6,
+        "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
         "id": "cigarettes_week",
-        "text": "A week of air like this = 44 cigarettes. Your lungs are keeping the receipts.",
+        "text": "A week of air like this = 36 cigarettes. Your lungs are keeping the receipts.",
         "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence",
         "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
         "caveat": "Extends the Berkeley Earth per-day rule of thumb across a week at the same level. Real weeks vary day to day."
       }
     },
-    "bengaluru": {
-      "name": "Bengaluru",
+    "pune": {
+      "name": "Pune",
       "now": {
-        "pm25": 67.0,
+        "pm25": 120.0,
         "source": "cpcb",
-        "last_update": "25-12-2026 07:00:00"
+        "last_update": "26-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-25",
-        "pm25": 30.0,
-        "lo": 24.7,
-        "hi": 41.1,
-        "aqi": 50,
-        "category": "Good"
+        "target_date": "2026-12-26",
+        "pm25": 45.0,
+        "lo": 32.3,
+        "hi": 60.6,
+        "aqi": 75,
+        "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-26",
-        "pm25": 29.5,
-        "lo": 21.4,
-        "hi": 40.1,
-        "aqi": 49,
-        "category": "Good"
+        "target_date": "2026-12-27",
+        "pm25": 46.3,
+        "lo": 31.5,
+        "hi": 60.9,
+        "aqi": 78,
+        "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-24",
+        "target_date": "2026-12-25",
         "lead_days": 1,
-        "predicted": 35.4,
-        "actual": 34.0,
-        "pct_error": 4.1,
+        "predicted": 44.5,
+        "actual": 44.8,
+        "pct_error": 0.7,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "archive_worst_season",
-        "text": "Worst day this season so far: 50 ug/m3 on 2026-12-20. Today is close to that. Receipts in the repo.",
+        "id": "who_daily_multiple",
+        "text": "That is 8x the WHO daily safe limit. The limit is 15. We are not close.",
+        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 24-hour average 15 ug/m3)",
+        "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
+        "caveat": "WHO guidelines are health-based targets, not legal limits. India's own national standard (60 ug/m3 for 24h PM2.5) is four times looser."
+      }
+    },
+    "bengaluru": {
+      "name": "Bengaluru",
+      "now": {
+        "pm25": 66.0,
+        "source": "cpcb",
+        "last_update": "26-12-2026 07:00:00"
+      },
+      "today": {
+        "target_date": "2026-12-26",
+        "pm25": 26.7,
+        "lo": 23.4,
+        "hi": 36.7,
+        "aqi": 45,
+        "category": "Good"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-27",
+        "pm25": 26.5,
+        "lo": 21.3,
+        "hi": 37.9,
+        "aqi": 44,
+        "category": "Good"
+      },
+      "yesterday": {
+        "target_date": "2026-12-25",
+        "lead_days": 1,
+        "predicted": 30.0,
+        "actual": 27.5,
+        "pct_error": 9.1,
+        "in_band": true,
+        "obs_source": "cams"
+      },
+      "comparison": {
+        "id": "archive_percentile",
+        "text": "Today's air is worse than 100 percent of days this season in Bengaluru. Ranked, logged, versioned.",
         "source_name": "VAYU archive (this repository's observation files)",
         "source_url": "https://github.com/shamathakur77/vayu",
-        "caveat": "Computed from this project's own logged observations, which start when the project started. Git history is the proof."
+        "caveat": "Season means the trailing 90 days of this project's own observations. Small archive early on means noisy percentiles, and the repo shows exactly how small."
       }
     },
     "nashik": {
       "name": "Nashik",
       "now": {
-        "pm25": 102.5,
+        "pm25": 114.0,
         "source": "cpcb",
-        "last_update": "25-12-2026 07:00:00"
+        "last_update": "26-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-25",
-        "pm25": 47.7,
-        "lo": 31.4,
-        "hi": 54.0,
-        "aqi": 80,
+        "target_date": "2026-12-26",
+        "pm25": 54.3,
+        "lo": 37.2,
+        "hi": 60.2,
+        "aqi": 91,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-26",
-        "pm25": 46.2,
-        "lo": 30.9,
-        "hi": 53.7,
-        "aqi": 77,
+        "target_date": "2026-12-27",
+        "pm25": 51.1,
+        "lo": 36.7,
+        "hi": 57.1,
+        "aqi": 86,
         "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-24",
+        "target_date": "2026-12-25",
         "lead_days": 1,
-        "predicted": 53.4,
-        "actual": 39.3,
-        "pct_error": 35.9,
+        "predicted": 47.7,
+        "actual": 50.2,
+        "pct_error": 5.0,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "who_annual_multiple",
-        "text": "If every day were like today, you would live at 20x the WHO annual safe level.",
-        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 annual average 5 ug/m3)",
-        "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
-        "caveat": "Compares one day against an annual guideline, so it describes a hypothetical year of days like today, not your actual annual exposure."
+        "id": "aqli_life_years",
+        "text": "Live with this air permanently and it prices out at about 11 years of life expectancy. That is the math, not a mood.",
+        "source_name": "AQLI methodology (Ebenstein et al. 2017), University of Chicago EPIC",
+        "source_url": "https://aqli.epic.uchicago.edu/about/methodology",
+        "caveat": "The AQLI conversion (0.98 years per 10 ug/m3) applies to sustained lifetime exposure, so this is what today's level would cost if it were your permanent normal, not the cost of one bad day."
       }
     }
   }
