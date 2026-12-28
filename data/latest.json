@@ -1,205 +1,205 @@
 {
-  "generated_at": "2026-12-27T01:29:10Z",
-  "date_ist": "2026-12-27",
+  "generated_at": "2026-12-28T02:06:43Z",
+  "date_ist": "2026-12-28",
   "cities": {
     "delhi": {
       "name": "Delhi",
       "now": {
-        "pm25": 325.0,
+        "pm25": 344.5,
         "source": "cpcb",
-        "last_update": "27-12-2026 05:00:00"
+        "last_update": "28-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-27",
-        "pm25": 111.0,
-        "lo": 88.6,
-        "hi": 174.4,
-        "aqi": 270,
-        "category": "Poor"
-      },
-      "tomorrow": {
         "target_date": "2026-12-28",
-        "pm25": 122.2,
-        "lo": 85.8,
-        "hi": 188.6,
-        "aqi": 303,
+        "pm25": 130.3,
+        "lo": 95.8,
+        "hi": 164.2,
+        "aqi": 309,
         "category": "Very Poor"
       },
+      "tomorrow": {
+        "target_date": "2026-12-29",
+        "pm25": 110.2,
+        "lo": 74.7,
+        "hi": 144.1,
+        "aqi": 268,
+        "category": "Poor"
+      },
       "yesterday": {
-        "target_date": "2026-12-26",
+        "target_date": "2026-12-27",
         "lead_days": 1,
-        "predicted": 99.3,
-        "actual": 108.7,
-        "pct_error": 8.6,
+        "predicted": 111.0,
+        "actual": 148.5,
+        "pct_error": 25.3,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "who_annual_multiple",
-        "text": "If every day were like today, you would live at 65x the WHO annual safe level.",
-        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 annual average 5 ug/m3)",
-        "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
-        "caveat": "Compares one day against an annual guideline, so it describes a hypothetical year of days like today, not your actual annual exposure."
+        "id": "aqli_life_years",
+        "text": "Live with this air permanently and it prices out at about 33 years of life expectancy. That is the math, not a mood.",
+        "source_name": "AQLI methodology (Ebenstein et al. 2017), University of Chicago EPIC",
+        "source_url": "https://aqli.epic.uchicago.edu/about/methodology",
+        "caveat": "The AQLI conversion (0.98 years per 10 ug/m3) applies to sustained lifetime exposure, so this is what today's level would cost if it were your permanent normal, not the cost of one bad day."
       }
     },
     "mumbai": {
       "name": "Mumbai",
       "now": {
-        "pm25": 87.5,
+        "pm25": 57.0,
         "source": "cpcb",
-        "last_update": "27-12-2026 05:00:00"
+        "last_update": "28-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-27",
-        "pm25": 45.0,
-        "lo": 40.6,
-        "hi": 60.3,
-        "aqi": 76,
+        "target_date": "2026-12-28",
+        "pm25": 44.3,
+        "lo": 36.5,
+        "hi": 58.4,
+        "aqi": 74,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2026-12-28",
-        "pm25": 45.6,
-        "lo": 44.5,
-        "hi": 66.9,
-        "aqi": 76,
+        "target_date": "2026-12-29",
+        "pm25": 46.7,
+        "lo": 40.3,
+        "hi": 60.3,
+        "aqi": 78,
         "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-26",
+        "target_date": "2026-12-27",
         "lead_days": 1,
-        "predicted": 53.4,
-        "actual": 62.3,
-        "pct_error": 14.3,
+        "predicted": 45.0,
+        "actual": 51.0,
+        "pct_error": 11.8,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "who_daily_multiple",
-        "text": "That is 6x the WHO daily safe limit. The limit is 15. We are not close.",
-        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 24-hour average 15 ug/m3)",
-        "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
-        "caveat": "WHO guidelines are health-based targets, not legal limits. India's own national standard (60 ug/m3 for 24h PM2.5) is four times looser."
-      }
-    },
-    "pune": {
-      "name": "Pune",
-      "now": {
-        "pm25": 178.0,
-        "source": "cpcb",
-        "last_update": "27-12-2026 05:00:00"
-      },
-      "today": {
-        "target_date": "2026-12-27",
-        "pm25": 58.5,
-        "lo": 39.7,
-        "hi": 72.1,
-        "aqi": 98,
-        "category": "Satisfactory"
-      },
-      "tomorrow": {
-        "target_date": "2026-12-28",
-        "pm25": 57.9,
-        "lo": 43.2,
-        "hi": 71.2,
-        "aqi": 97,
-        "category": "Satisfactory"
-      },
-      "yesterday": {
-        "target_date": "2026-12-26",
-        "lead_days": 1,
-        "predicted": 45.0,
-        "actual": 60.9,
-        "pct_error": 26.1,
-        "in_band": false,
-        "obs_source": "cams"
-      },
-      "comparison": {
         "id": "who_annual_multiple",
-        "text": "If every day were like today, you would live at 36x the WHO annual safe level.",
+        "text": "If every day were like today, you would live at 11x the WHO annual safe level.",
         "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 annual average 5 ug/m3)",
         "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
         "caveat": "Compares one day against an annual guideline, so it describes a hypothetical year of days like today, not your actual annual exposure."
       }
     },
-    "bengaluru": {
-      "name": "Bengaluru",
+    "pune": {
+      "name": "Pune",
       "now": {
-        "pm25": 64.0,
+        "pm25": 223.5,
         "source": "cpcb",
-        "last_update": "27-12-2026 05:00:00"
+        "last_update": "28-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-27",
-        "pm25": 22.9,
-        "lo": 19.3,
-        "hi": 34.7,
-        "aqi": 38,
-        "category": "Good"
+        "target_date": "2026-12-28",
+        "pm25": 61.7,
+        "lo": 43.1,
+        "hi": 73.5,
+        "aqi": 107,
+        "category": "Moderate"
       },
       "tomorrow": {
-        "target_date": "2026-12-28",
-        "pm25": 23.2,
-        "lo": 22.1,
-        "hi": 36.5,
-        "aqi": 39,
-        "category": "Good"
+        "target_date": "2026-12-29",
+        "pm25": 56.2,
+        "lo": 41.6,
+        "hi": 71.7,
+        "aqi": 94,
+        "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-26",
+        "target_date": "2026-12-27",
         "lead_days": 1,
-        "predicted": 26.7,
-        "actual": 25.1,
-        "pct_error": 6.4,
+        "predicted": 58.5,
+        "actual": 68.5,
+        "pct_error": 14.6,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "cigarettes_day",
-        "text": "Breathing Bengaluru air today = smoking 2.9 cigarettes. No lighter needed.",
-        "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence (Richard A. Muller and Elizabeth A. Muller)",
+        "id": "kids_breathe_faster",
+        "text": "Kids breathe faster than adults, so they absorb more of this per kilo. They also live closer to the ground, where some pollutants peak. WHO's words, not ours.",
+        "source_name": "WHO, More than 90% of the world's children breathe toxic air every day (2018)",
+        "source_url": "https://www.who.int/news/item/29-10-2018-more-than-90-of-the-worlds-children-breathe-toxic-air-every-day",
+        "caveat": "Direct WHO statements: children 'breathe more rapidly than adults and so absorb more pollutants' and 'live closer to the ground, where some pollutants reach peak concentrations'."
+      }
+    },
+    "bengaluru": {
+      "name": "Bengaluru",
+      "now": {
+        "pm25": 43.0,
+        "source": "cpcb",
+        "last_update": "28-12-2026 07:00:00"
+      },
+      "today": {
+        "target_date": "2026-12-28",
+        "pm25": 20.5,
+        "lo": 15.7,
+        "hi": 31.4,
+        "aqi": 34,
+        "category": "Good"
+      },
+      "tomorrow": {
+        "target_date": "2026-12-29",
+        "pm25": 19.6,
+        "lo": 14.0,
+        "hi": 33.5,
+        "aqi": 33,
+        "category": "Good"
+      },
+      "yesterday": {
+        "target_date": "2026-12-27",
+        "lead_days": 1,
+        "predicted": 22.9,
+        "actual": 14.7,
+        "pct_error": 55.8,
+        "in_band": false,
+        "obs_source": "cams"
+      },
+      "comparison": {
+        "id": "cigarettes_week",
+        "text": "A week of air like this = 14 cigarettes. Your lungs are keeping the receipts.",
+        "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence",
         "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
-        "caveat": "A rule of thumb comparing health effects, not identical smoke. The authors call it a rough estimate, and unlike smoking, polluted air is breathed by everyone including kids."
+        "caveat": "Extends the Berkeley Earth per-day rule of thumb across a week at the same level. Real weeks vary day to day."
       }
     },
     "nashik": {
       "name": "Nashik",
       "now": {
-        "pm25": 121.0,
+        "pm25": 80.5,
         "source": "cpcb",
-        "last_update": "27-12-2026 05:00:00"
+        "last_update": "28-12-2026 07:00:00"
       },
       "today": {
-        "target_date": "2026-12-27",
-        "pm25": 67.2,
-        "lo": 43.4,
-        "hi": 77.1,
-        "aqi": 125,
+        "target_date": "2026-12-28",
+        "pm25": 68.1,
+        "lo": 41.7,
+        "hi": 76.8,
+        "aqi": 128,
         "category": "Moderate"
       },
       "tomorrow": {
-        "target_date": "2026-12-28",
-        "pm25": 62.9,
-        "lo": 40.6,
-        "hi": 71.7,
-        "aqi": 111,
+        "target_date": "2026-12-29",
+        "pm25": 64.4,
+        "lo": 41.0,
+        "hi": 77.6,
+        "aqi": 116,
         "category": "Moderate"
       },
       "yesterday": {
-        "target_date": "2026-12-26",
+        "target_date": "2026-12-27",
         "lead_days": 1,
-        "predicted": 54.3,
-        "actual": 82.5,
-        "pct_error": 34.2,
-        "in_band": false,
+        "predicted": 67.2,
+        "actual": 76.7,
+        "pct_error": 12.4,
+        "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "epa_translation",
-        "text": "In the US, today's air would be officially rated 'Unhealthy'. Here it is called Tuesday.",
-        "source_name": "US EPA, Technical Assistance Document for the Reporting of Daily Air Quality (AirNow, 2024 breakpoints)",
-        "source_url": "https://document.airnow.gov/technical-assistance-document-for-the-reporting-of-daily-air-quailty.pdf",
-        "caveat": "US categories use the same pollutant with stricter cut points than India's AQI, which is why the same air sounds scarier in American."
+        "id": "cpcb_official",
+        "text": "Official Indian AQI: 169 out of 500, category 'Moderate'. That is the government's own scale.",
+        "source_name": "CPCB, National Air Quality Index (PM2.5 breakpoints)",
+        "source_url": "https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvQWJvdXRfQVFJLnBkZg==",
+        "caveat": "Computed from PM2.5 alone. The full CPCB AQI takes the worst sub-index across pollutants, so the official city AQI can be higher on days another pollutant dominates."
       }
     }
   }
