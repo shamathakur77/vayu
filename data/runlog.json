@@ -1,6 +1,8 @@
 {
-  "finished_at": "2027-01-01T02:34:09Z",
-  "errors": [],
+  "finished_at": "2027-01-02T02:38:48Z",
+  "errors": [
+    "nashik: forecast weather failed: all 3 attempts failed for https://api.open-meteo.com/v1/forecast: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)\"))"
+  ],
   "cities_forecast": [
     "bengaluru",
     "delhi",

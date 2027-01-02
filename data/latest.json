@@ -1,197 +1,157 @@
 {
-  "generated_at": "2027-01-01T02:33:54Z",
-  "date_ist": "2027-01-01",
+  "generated_at": "2027-01-02T02:38:36Z",
+  "date_ist": "2027-01-02",
   "cities": {
     "delhi": {
       "name": "Delhi",
       "now": {
-        "pm25": 276.5,
+        "pm25": 264.0,
         "source": "cpcb",
-        "last_update": "01-01-2027 07:00:00"
+        "last_update": "02-01-2027 07:00:00"
       },
       "today": {
-        "target_date": "2027-01-01",
-        "pm25": 71.8,
-        "lo": 47.8,
-        "hi": 109.5,
-        "aqi": 140,
+        "target_date": "2027-01-02",
+        "pm25": 84.6,
+        "lo": 60.9,
+        "hi": 138.7,
+        "aqi": 182,
         "category": "Moderate"
       },
       "tomorrow": {
-        "target_date": "2027-01-02",
-        "pm25": 81.4,
-        "lo": 40.4,
-        "hi": 132.4,
-        "aqi": 172,
-        "category": "Moderate"
+        "target_date": "2027-01-03",
+        "pm25": 131.7,
+        "lo": 90.8,
+        "hi": 167.8,
+        "aqi": 310,
+        "category": "Very Poor"
       },
       "yesterday": {
-        "target_date": "2026-12-31",
+        "target_date": "2027-01-01",
         "lead_days": 1,
-        "predicted": 74.9,
-        "actual": 67.7,
-        "pct_error": 10.6,
+        "predicted": 71.8,
+        "actual": 82.9,
+        "pct_error": 13.4,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
-        "id": "cigarettes_week",
-        "text": "A week of air like this = 88 cigarettes. Your lungs are keeping the receipts.",
+        "id": "pack_day",
+        "text": "Today is 0.6 of a full pack of cigarettes, just from breathing.",
         "source_name": "Berkeley Earth, Air Pollution and Cigarette Equivalence",
         "source_url": "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
-        "caveat": "Extends the Berkeley Earth per-day rule of thumb across a week at the same level. Real weeks vary day to day."
+        "caveat": "Derived from the Berkeley Earth rule (22 ug/m3 per cigarette, 20 per pack). Only shown on days above 220 ug/m3, where pack math stops being hyperbole."
       }
     },
     "mumbai": {
       "name": "Mumbai",
       "now": {
-        "pm25": 145.0,
+        "pm25": 90.0,
         "source": "cpcb",
-        "last_update": "01-01-2027 07:00:00"
+        "last_update": "02-01-2027 07:00:00"
       },
       "today": {
-        "target_date": "2027-01-01",
-        "pm25": 70.2,
-        "lo": 58.8,
-        "hi": 94.7,
-        "aqi": 135,
+        "target_date": "2027-01-02",
+        "pm25": 87.0,
+        "lo": 54.1,
+        "hi": 94.8,
+        "aqi": 190,
         "category": "Moderate"
       },
       "tomorrow": {
-        "target_date": "2027-01-02",
-        "pm25": 74.4,
-        "lo": 53.4,
-        "hi": 91.6,
-        "aqi": 149,
-        "category": "Moderate"
+        "target_date": "2027-01-03",
+        "pm25": 90.7,
+        "lo": 52.9,
+        "hi": 102.0,
+        "aqi": 203,
+        "category": "Poor"
       },
       "yesterday": {
-        "target_date": "2026-12-31",
-        "lead_days": 1,
-        "predicted": 63.1,
-        "actual": 84.0,
-        "pct_error": 24.9,
-        "in_band": true,
-        "obs_source": "cams"
-      },
-      "comparison": {
-        "id": "who_daily_multiple",
-        "text": "That is 9.5x the WHO daily safe limit. The limit is 15. We are not close.",
-        "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 24-hour average 15 ug/m3)",
-        "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
-        "caveat": "WHO guidelines are health-based targets, not legal limits. India's own national standard (60 ug/m3 for 24h PM2.5) is four times looser."
-      }
-    },
-    "pune": {
-      "name": "Pune",
-      "now": {
-        "pm25": 107.0,
-        "source": "cpcb",
-        "last_update": "01-01-2027 07:00:00"
-      },
-      "today": {
         "target_date": "2027-01-01",
-        "pm25": 32.3,
-        "lo": 23.1,
-        "hi": 89.1,
-        "aqi": 55,
-        "category": "Satisfactory"
-      },
-      "tomorrow": {
-        "target_date": "2027-01-02",
-        "pm25": 41.1,
-        "lo": 28.3,
-        "hi": 95.5,
-        "aqi": 69,
-        "category": "Satisfactory"
-      },
-      "yesterday": {
-        "target_date": "2026-12-31",
         "lead_days": 1,
-        "predicted": 38.3,
-        "actual": 33.9,
-        "pct_error": 13.0,
+        "predicted": 70.2,
+        "actual": 81.7,
+        "pct_error": 14.1,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
         "id": "who_annual_multiple",
-        "text": "If every day were like today, you would live at 21x the WHO annual safe level.",
+        "text": "If every day were like today, you would live at 18x the WHO annual safe level.",
         "source_name": "WHO, 2021 Global Air Quality Guidelines (PM2.5 annual average 5 ug/m3)",
         "source_url": "https://www.who.int/news/item/04-04-2022-billions-of-people-still-breathe-unhealthy-air-new-who-data",
         "caveat": "Compares one day against an annual guideline, so it describes a hypothetical year of days like today, not your actual annual exposure."
       }
     },
-    "bengaluru": {
-      "name": "Bengaluru",
+    "pune": {
+      "name": "Pune",
       "now": {
-        "pm25": 42.0,
+        "pm25": 95.5,
         "source": "cpcb",
-        "last_update": "01-01-2027 07:00:00"
+        "last_update": "02-01-2027 07:00:00"
       },
       "today": {
-        "target_date": "2027-01-01",
-        "pm25": 15.5,
-        "lo": 9.2,
-        "hi": 22.2,
-        "aqi": 26,
-        "category": "Good"
+        "target_date": "2027-01-02",
+        "pm25": 40.1,
+        "lo": 25.4,
+        "hi": 48.2,
+        "aqi": 67,
+        "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2027-01-02",
-        "pm25": 23.3,
-        "lo": 12.1,
-        "hi": 30.6,
-        "aqi": 39,
-        "category": "Good"
+        "target_date": "2027-01-03",
+        "pm25": 40.1,
+        "lo": 23.9,
+        "hi": 52.0,
+        "aqi": 68,
+        "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-31",
+        "target_date": "2027-01-01",
         "lead_days": 1,
-        "predicted": 16.6,
-        "actual": 10.2,
-        "pct_error": 62.7,
+        "predicted": 32.3,
+        "actual": 35.0,
+        "pct_error": 7.7,
         "in_band": true,
         "obs_source": "cams"
       },
       "comparison": {
         "id": "aqli_life_years",
-        "text": "Live with this air permanently and it prices out at about 3.5 years of life expectancy. That is the math, not a mood.",
+        "text": "Live with this air permanently and it prices out at about 9 years of life expectancy. That is the math, not a mood.",
         "source_name": "AQLI methodology (Ebenstein et al. 2017), University of Chicago EPIC",
         "source_url": "https://aqli.epic.uchicago.edu/about/methodology",
         "caveat": "The AQLI conversion (0.98 years per 10 ug/m3) applies to sustained lifetime exposure, so this is what today's level would cost if it were your permanent normal, not the cost of one bad day."
       }
     },
-    "nashik": {
-      "name": "Nashik",
+    "bengaluru": {
+      "name": "Bengaluru",
       "now": {
-        "pm25": 101.0,
+        "pm25": 64.0,
         "source": "cpcb",
-        "last_update": "01-01-2027 07:00:00"
+        "last_update": "02-01-2027 07:00:00"
       },
       "today": {
-        "target_date": "2027-01-01",
-        "pm25": 45.7,
-        "lo": 34.1,
-        "hi": 59.4,
-        "aqi": 77,
+        "target_date": "2027-01-02",
+        "pm25": 31.1,
+        "lo": 19.6,
+        "hi": 40.5,
+        "aqi": 53,
         "category": "Satisfactory"
       },
       "tomorrow": {
-        "target_date": "2027-01-02",
-        "pm25": 49.7,
-        "lo": 34.2,
-        "hi": 63.5,
-        "aqi": 83,
+        "target_date": "2027-01-03",
+        "pm25": 31.6,
+        "lo": 20.5,
+        "hi": 41.9,
+        "aqi": 54,
         "category": "Satisfactory"
       },
       "yesterday": {
-        "target_date": "2026-12-31",
+        "target_date": "2027-01-01",
         "lead_days": 1,
-        "predicted": 42.4,
-        "actual": 49.7,
-        "pct_error": 14.7,
-        "in_band": true,
+        "predicted": 15.5,
+        "actual": 26.6,
+        "pct_error": 41.7,
+        "in_band": false,
         "obs_source": "cams"
       },
       "comparison": {
@@ -200,6 +160,46 @@
         "source_name": "US EPA, Technical Assistance Document for the Reporting of Daily Air Quality (AirNow, 2024 breakpoints)",
         "source_url": "https://document.airnow.gov/technical-assistance-document-for-the-reporting-of-daily-air-quailty.pdf",
         "caveat": "US categories use the same pollutant with stricter cut points than India's AQI, which is why the same air sounds scarier in American."
+      }
+    },
+    "nashik": {
+      "name": "Nashik",
+      "now": {
+        "pm25": 94.0,
+        "source": "cpcb",
+        "last_update": "02-01-2027 07:00:00"
+      },
+      "today": {
+        "target_date": "2027-01-02",
+        "pm25": 44.9,
+        "lo": 35.0,
+        "hi": 57.2,
+        "aqi": 75,
+        "category": "Satisfactory"
+      },
+      "tomorrow": {
+        "target_date": "2027-01-03",
+        "pm25": 47.5,
+        "lo": 33.6,
+        "hi": 58.1,
+        "aqi": 80,
+        "category": "Satisfactory"
+      },
+      "yesterday": {
+        "target_date": "2027-01-01",
+        "lead_days": 1,
+        "predicted": 45.7,
+        "actual": 53.3,
+        "pct_error": 14.3,
+        "in_band": true,
+        "obs_source": "cams"
+      },
+      "comparison": {
+        "id": "cpcb_official",
+        "text": "Official Indian AQI: 214 out of 500, category 'Poor'. That is the government's own scale.",
+        "source_name": "CPCB, National Air Quality Index (PM2.5 breakpoints)",
+        "source_url": "https://cpcb.nic.in/displaypdf.php?id=bmF0aW9uYWwtYWlyLXF1YWxpdHktaW5kZXgvQWJvdXRfQVFJLnBkZg==",
+        "caveat": "Computed from PM2.5 alone. The full CPCB AQI takes the worst sub-index across pollutants, so the official city AQI can be higher on days another pollutant dominates."
       }
     }
   }
